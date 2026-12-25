@@ -11,4 +11,4 @@ For Emercity Schools, we're testing a small AI model that turns a written emerge
 
 We're currently working toward professional clinical validation of our rules.
 
-Made by Pranav Venkateswaran, Siddarth Sankar, Akshay Chapuri and Siva Annand, juniors at Thomas Jefferson High School for Science and Technology.
+Made by Pranav Venkateswaran, Siddarth Sankar, Akshay Chapuri and Siva Anand, juniors at Thomas Jefferson High School for Science and Technology.
